@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="642" viewBox="0 0 1000 642" role="img"><title>Featured public repositories — my orbital system</title><defs><radialGradient id="planet0" cx=".23" cy=".18" r=".86"><stop stop-color="#f5f5f5" /><stop offset=".25" stop-color="#40bace" /><stop offset=".66" stop-color="#40bace" stop-opacity=".65" /><stop offset="1" stop-color="#141414" /></radialGradient><radialGradient id="planet1" cx=".23" cy=".18" r=".86"><stop stop-color="#f5f5f5" /><stop offset=".25" stop-color="#e0b349" /><stop offset=".66" stop-color="#e0b349" stop-opacity=".65" /><stop offset="1" stop-color="#141414" /></radialGradient><radialGradient id="planet2" cx=".23" cy=".18" r=".86"><stop stop-color="#f5f5f5" /><stop offset=".25" stop-color="#b3a2d2" /><stop offset=".66" stop-color="#b3a2d2" stop-opacity=".65" /><stop offset="1" stop-color="#141414" /></radialGradient><radialGradient id="planet3" cx=".23" cy=".18" r=".86"><stop stop-color="#f5f5f5" /><stop offset=".25" stop-color="#77c4a0" /><stop offset=".66" stop-color="#77c4a0" stop-opacity=".65" /><stop offset="1" stop-color="#141414" /></radialGradient><radialGradient id="planet4" cx=".23" cy=".18" r=".86"><stop stop-color="#f5f5f5" /><stop offset=".25" stop-color="#e2966f" /><stop offset=".66" stop-color="#e2966f" stop-opacity=".65" /><stop offset="1" stop-color="#141414" /></radialGradient><radialGradient id="space"><stop stop-color="#343238" /><stop offset=".65" stop-color="#1a2023" /><stop offset="1" stop-color="#141414" /></radialGradient><radialGradient id="hole"><stop offset=".58" stop-color="#030303" /><stop offset=".72" stop-color="#080808" /><stop offset=".78" stop-color="#c08b37" /><stop offset=".83" stop-color="#fff0a0" /><stop offset=".89" stop-color="#b97432" /><stop offset="1" stop-color="#252525" stop-opacity="0" /></radialGradient><linearGradient id="disk"><stop stop-color="#40bace" stop-opacity=".15" /><stop offset=".35" stop-color="#e0b349" /><stop offset=".58" stop-color="#fff4cc" /><stop offset="1" stop-color="#40bace" stop-opacity=".15" /></linearGradient><style>/* Versyi-inspired motion. Static artwork is complete unless motion is preferred. */
+@keyframes reveal{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}
+@keyframes tile{from{opacity:.15;transform:scaleY(.05)}to{opacity:1;transform:scaleY(1)}}
+@keyframes typein{from{opacity:0;transform:translateX(-4px)}to{opacity:1;transform:translateX(0)}}
+@keyframes cursor{0%,60%,100%{opacity:1}75%,85%{opacity:.15}}
+@keyframes scan{0%{transform:translateY(0);opacity:0}15%{opacity:.8}80%{opacity:.3}100%{transform:translateY(248px);opacity:0}}
+@keyframes tint{0%,100%{fill:#dadada}35%{fill:#e0b349}70%{fill:#40bace}}
+@keyframes pulse{0%,100%{opacity:.9}50%{opacity:.28}}
+@keyframes ping{0%{scale:1;opacity:.65}80%,100%{scale:2.4;opacity:0}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+@keyframes flow{to{stroke-dashoffset:var(--dash-cycle,-32px)}}
+@keyframes sweep{0%{transform:translateX(-25px);opacity:0}12%{opacity:.65}88%{opacity:.35}100%{transform:translateX(747px);opacity:0}}
+@keyframes roofs{0%,100%{opacity:1}50%{opacity:.8}}
+@keyframes pixelglow{0%,100%{opacity:.2}50%{opacity:.85}}
+@media(prefers-reduced-motion:no-preference){
+ .row{animation:typein .55s cubic-bezier(.16,1,.3,1) both}
+ .pixel{animation:tile .8s cubic-bezier(.16,1,.3,1) both;transform-box:fill-box;transform-origin:center}
+ .label,.card{animation:reveal .95s cubic-bezier(.16,1,.3,1) both}
+ .caret{animation:cursor 1.5s infinite}
+ .scan{animation:scan 5s linear infinite}
+ .signal{animation:tint 6s ease-in-out infinite}
+ .tile{animation:tile .85s cubic-bezier(.16,1,.3,1) both;transform-box:fill-box;transform-origin:bottom}
+ .tower{animation:tile 1.15s cubic-bezier(.16,1,.3,1) both;animation-delay:var(--tower-delay,0ms);transform-box:fill-box;transform-origin:bottom}
+ .roof{animation:roofs 5s ease-in-out infinite}
+ .live{animation:pulse 2.8s ease-in-out infinite}
+ .ping{animation:ping 2.8s ease-out infinite;transform-box:fill-box;transform-origin:center}
+ .float{animation:float 3.8s ease-in-out infinite}
+ .flow{animation:flow 3s linear infinite}
+ .sweep{animation:sweep 8s linear infinite}
+ .glowpixel{animation:pixelglow 3.5s ease-in-out infinite}
+}
+/* The identity's staggered intro repeats in a four-second cycle. */
+@keyframes identityReplay{0%{opacity:0;transform:translateY(7px)}18%,84%{opacity:1;transform:translateY(0)}100%{opacity:0;transform:translateY(-3px)}}
+@keyframes pixelReplay{0%{opacity:0;scale:.15}16%,84%{opacity:1;scale:1}100%{opacity:0;scale:.65}}
+@keyframes contributionWave{0%,70%,100%{opacity:0}22%{opacity:.66}38%{opacity:.12}}
+@keyframes litWindow{0%,100%{opacity:.32}22%,57%{opacity:.95}70%{opacity:.45}}
+@keyframes roadCar{0%{transform:translate(0,0);opacity:0}8%,92%{opacity:1}100%{transform:translate(var(--road-dx,870px),var(--road-dy,122px));opacity:0}}
+@keyframes roadCarBack{0%{transform:translate(var(--road-dx,870px),var(--road-dy,122px));opacity:0}8%,92%{opacity:1}100%{transform:translate(0,0);opacity:0}}
+@keyframes beacon{0%,100%{opacity:.25}45%,55%{opacity:1}}
+@media(prefers-reduced-motion:no-preference){
+ .identity .row,.identity .label{animation-name:identityReplay;animation-duration:4s;animation-iteration-count:infinite;animation-timing-function:cubic-bezier(.16,1,.3,1)}
+ .identity .pixel{animation-name:pixelReplay;animation-duration:4s;animation-iteration-count:infinite;animation-timing-function:cubic-bezier(.16,1,.3,1)}
+ .contribpulse{animation:contributionWave 5s ease-in-out infinite}
+ .window-lit{animation:litWindow 5s ease-in-out infinite}
+ .car-forward{animation:roadCar 13s linear infinite}
+ .car-back{animation:roadCarBack 17s linear infinite}
+ .beacon{animation:beacon 3s ease-in-out infinite}
+}
+@keyframes diskspin{to{stroke-dashoffset:var(--dash-cycle,-44px)}}@media(prefers-reduced-motion:no-preference){.disk{animation:diskspin 3s linear infinite}}</style></defs><rect x="1" y="1" width="998" height="640" rx="12" fill="url(#space)" stroke="#414141" /><g transform="scale(1.210653753)"><g class="profile-browser-chrome" font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace">
+<rect x="2" y="2" width="822" height="42" rx="11" fill="#202020" />
+<circle cx="19" cy="23" r="5.8" fill="#858c9a" /><circle cx="40" cy="23" r="5.8" fill="#e0b349" /><circle cx="61" cy="23" r="5.8" fill="#40bace" />
+<rect x="218" y="9" width="390" height="28" rx="7" fill="#141414" stroke="#414141" />
+<circle cx="234" cy="23" r="3" fill="#40bace" />
+<text x="413" y="27" text-anchor="middle" font-size="12" fill="#afbecc">github.com/proxsyi / pinned projects</text>
+<g transform="translate(791 23)">
+<path d="M-9 0H9M0 -9V9" fill="none" stroke="#515b6f" stroke-width="1.1" stroke-linecap="round" />
+<rect x="-2" y="-11" width="4" height="4" rx=".6" fill="#40bace" opacity=".65" class="glowpixel" style="animation-delay:0ms" />
+<rect x="-2" y="-6.5" width="4" height="4" rx=".6" fill="#40bace" opacity=".8" />
+<rect x="-11" y="-2" width="4" height="4" rx=".6" fill="#e0b349" opacity=".65" class="glowpixel" style="animation-delay:350ms" />
+<rect x="-6.5" y="-2" width="4" height="4" rx=".6" fill="#40bace" opacity=".8" />
+<rect x="-2" y="-2" width="4" height="4" rx=".6" fill="#afbecc" />
+<rect x="2.5" y="-2" width="4" height="4" rx=".6" fill="#40bace" opacity=".8" />
+<rect x="7" y="-2" width="4" height="4" rx=".6" fill="#40bace" opacity=".65" class="glowpixel" style="animation-delay:700ms" />
+<rect x="-2" y="2.5" width="4" height="4" rx=".6" fill="#40bace" opacity=".8" />
+<rect x="-2" y="7" width="4" height="4" rx=".6" fill="#e0b349" opacity=".65" class="glowpixel" style="animation-delay:1050ms" />
+</g>
+<path d="M12 44H814" stroke="#515b6f" stroke-dasharray="20 12" class="flow" fill="none" />
+</g>
+</g><g transform="translate(0 42)" font-family="IBM Plex Mono, ui-monospace, Menlo, Consolas, monospace"><path d="M719 503h3v3h-3ZM434 409h2v2h-2ZM149 315h1v1h-1ZM834 221h3v3h-3ZM549 127h2v2h-2ZM949 518h3v3h-3ZM664 424h2v2h-2ZM379 330h1v1h-1ZM94 236h3v3h-3ZM779 142h2v2h-2ZM494 48h1v1h-1ZM894 439h2v2h-2ZM609 345h1v1h-1ZM324 251h3v3h-3ZM39 157h2v2h-2ZM724 63h1v1h-1ZM439 548h3v3h-3ZM154 454h2v2h-2ZM839 360h1v1h-1ZM554 266h3v3h-3ZM269 172h2v2h-2ZM954 78h1v1h-1ZM669 563h3v3h-3ZM99 375h1v1h-1ZM784 281h3v3h-3ZM499 187h2v2h-2ZM214 93h1v1h-1ZM899 578h3v3h-3ZM614 484h2v2h-2ZM329 390h1v1h-1ZM44 296h3v3h-3ZM729 202h2v2h-2ZM444 108h1v1h-1ZM844 499h2v2h-2ZM274 311h3v3h-3Z" fill="#afbecc" opacity="0.13" /><path d="M171 115h2v2h-2ZM571 506h3v3h-3ZM286 412h2v2h-2ZM971 318h1v1h-1ZM401 130h2v2h-2ZM801 521h3v3h-3ZM516 427h2v2h-2ZM231 333h1v1h-1ZM916 239h3v3h-3ZM631 145h2v2h-2ZM61 536h3v3h-3ZM746 442h2v2h-2ZM461 348h1v1h-1ZM176 254h3v3h-3ZM576 66h1v1h-1ZM291 551h3v3h-3ZM976 457h2v2h-2ZM691 363h1v1h-1ZM406 269h3v3h-3ZM121 175h2v2h-2ZM806 81h1v1h-1ZM521 566h3v3h-3ZM236 472h2v2h-2ZM921 378h1v1h-1ZM636 284h3v3h-3ZM351 190h2v2h-2ZM751 581h3v3h-3ZM466 487h2v2h-2ZM181 393h1v1h-1ZM866 299h3v3h-3ZM581 205h2v2h-2ZM296 111h1v1h-1ZM696 502h2v2h-2ZM411 408h1v1h-1Z" fill="#afbecc" opacity="0.20" /><path d="M308 212h3v3h-3ZM23 118h2v2h-2ZM708 24h1v1h-1ZM423 509h3v3h-3ZM138 415h2v2h-2ZM823 321h1v1h-1ZM538 227h3v3h-3ZM253 133h2v2h-2ZM938 39h1v1h-1ZM653 524h3v3h-3ZM83 336h1v1h-1ZM768 242h3v3h-3ZM483 148h2v2h-2ZM883 539h3v3h-3ZM598 445h2v2h-2ZM313 351h1v1h-1ZM28 257h3v3h-3ZM713 163h2v2h-2ZM428 69h1v1h-1ZM143 554h3v3h-3ZM828 460h2v2h-2ZM258 272h3v3h-3ZM943 178h2v2h-2ZM658 84h1v1h-1ZM373 569h3v3h-3ZM88 475h2v2h-2ZM773 381h1v1h-1ZM488 287h3v3h-3ZM203 193h2v2h-2ZM888 99h1v1h-1ZM603 584h3v3h-3ZM318 490h2v2h-2ZM33 396h1v1h-1ZM433 208h2v2h-2ZM148 114h1v1h-1ZM548 505h2v2h-2Z" fill="#afbecc" opacity="0.27" /><path d="M445 309h1v1h-1ZM160 215h3v3h-3ZM560 27h1v1h-1ZM275 512h3v3h-3ZM960 418h2v2h-2ZM675 324h1v1h-1ZM390 230h3v3h-3ZM105 136h2v2h-2ZM790 42h1v1h-1ZM505 527h3v3h-3ZM220 433h2v2h-2ZM905 339h1v1h-1ZM620 245h3v3h-3ZM335 151h2v2h-2ZM735 542h3v3h-3ZM450 448h2v2h-2ZM165 354h1v1h-1ZM850 260h3v3h-3ZM565 166h2v2h-2ZM280 72h1v1h-1ZM965 557h3v3h-3ZM680 463h2v2h-2ZM395 369h1v1h-1ZM110 275h3v3h-3ZM795 181h2v2h-2ZM510 87h1v1h-1ZM910 478h2v2h-2ZM625 384h1v1h-1ZM340 290h3v3h-3ZM55 196h2v2h-2ZM740 102h1v1h-1ZM455 8h3v3h-3ZM170 493h2v2h-2ZM855 399h1v1h-1ZM570 305h3v3h-3ZM285 211h2v2h-2ZM970 117h1v1h-1ZM685 23h3v3h-3Z" fill="#afbecc" opacity="0.34" /><path d="M582 406h2v2h-2ZM297 312h1v1h-1ZM982 218h3v3h-3ZM697 124h2v2h-2ZM127 515h3v3h-3ZM812 421h2v2h-2ZM242 233h3v3h-3ZM927 139h2v2h-2ZM642 45h1v1h-1ZM357 530h3v3h-3ZM72 436h2v2h-2ZM757 342h1v1h-1ZM472 248h3v3h-3ZM187 154h2v2h-2ZM872 60h1v1h-1ZM587 545h3v3h-3ZM302 451h2v2h-2ZM17 357h1v1h-1ZM417 169h2v2h-2ZM132 75h1v1h-1ZM817 560h3v3h-3ZM532 466h2v2h-2ZM247 372h1v1h-1ZM932 278h3v3h-3ZM647 184h2v2h-2ZM362 90h1v1h-1ZM77 575h3v3h-3ZM762 481h2v2h-2ZM477 387h1v1h-1ZM192 293h3v3h-3ZM592 105h1v1h-1ZM22 496h2v2h-2ZM707 402h1v1h-1ZM422 308h3v3h-3ZM137 214h2v2h-2Z" fill="#afbecc" opacity="0.41" /><path d="M527 327h1v1h-1ZM543 366h1v1h-1ZM66 96h1v1h-1ZM559 405h1v1h-1Z" fill="#afbecc" opacity="0.13" class="glowpixel" style="animation-delay:0ms" /><path d="M845 121h2v2h-2ZM368 430h2v2h-2ZM861 160h2v2h-2ZM384 469h2v2h-2ZM877 199h2v2h-2Z" fill="#afbecc" opacity="0.20" class="glowpixel" style="animation-delay:1100ms" /><path d="M686 224h3v3h-3ZM209 533h3v3h-3ZM702 263h3v3h-3ZM225 572h3v3h-3ZM718 302h3v3h-3Z" fill="#afbecc" opacity="0.27" class="glowpixel" style="animation-delay:2200ms" /><text x="24" y="57" font-family="Space Grotesk, system-ui, sans-serif" font-size="26" font-weight="700" fill="#dadada">Everything I build, in orbit.</text><ellipse cx="500" cy="299" rx="228.5" ry="129.5" fill="none" stroke="#40bace" stroke-opacity=".38" stroke-width="1.2" stroke-dasharray="4 7" data-orbit-slot="3" /><ellipse cx="500" cy="299" rx="337.5" ry="176.5" fill="none" stroke="#e0b349" stroke-opacity=".38" stroke-width="1.2" stroke-dasharray="4 7" data-orbit-slot="5" /><ellipse cx="500" cy="299" rx="174" ry="106" fill="none" stroke="#b3a2d2" stroke-opacity=".38" stroke-width="1.2" stroke-dasharray="4 7" data-orbit-slot="1" /><ellipse cx="500" cy="299" rx="392" ry="200" fill="none" stroke="#77c4a0" stroke-opacity=".38" stroke-width="1.2" stroke-dasharray="4 7" data-orbit-slot="6" /><ellipse cx="500" cy="299" rx="283" ry="153" fill="none" stroke="#e2966f" stroke-opacity=".38" stroke-width="1.2" stroke-dasharray="4 7" data-orbit-slot="4" /><g transform="translate(500 299) rotate(-17) scale(1.13)"><ellipse rx="131" ry="38" fill="none" stroke="#e0b349" stroke-width="24" stroke-opacity=".10" /><ellipse rx="123" ry="33" fill="none" stroke="url(#disk)" stroke-width="11" stroke-opacity=".7" /><ellipse rx="137" ry="42" fill="none" stroke="url(#disk)" stroke-width="2" stroke-dasharray="20 9 3 12" class="disk" /><ellipse rx="110" ry="26" fill="none" stroke="url(#disk)" stroke-width="2" stroke-dasharray="5 9" class="disk" style="--dash-cycle:-42px" /><circle r="76" fill="url(#hole)" /><circle r="49" fill="#030303" stroke="#e0b349" stroke-opacity=".7" /><path d="M-123 0 A123 33 0 0 0 123 0" fill="none" stroke="url(#disk)" stroke-width="6" stroke-linecap="round" /></g></g></svg>
