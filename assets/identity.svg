@@ -128,17 +128,17 @@
 <text x="319" y="211" font-size="11" fill="#e0b349" font-weight="700">Versyi</text>
 <text x="309" y="229" font-size="9" fill="#afbecc" >Pinned • manual</text>
 </g>
-<g><title>SkyBridge — Opened pull request</title>
+<g><title>SkyBridge — Pull request activity</title>
 <rect x="467" y="190" width="160" height="52" rx="7" fill="#252525" stroke="#515b6f" />
 <rect x="476" y="201" width="4" height="4" rx="1" fill="#40bace" class="live"/>
 <text x="486" y="211" font-size="11" fill="#40bace" font-weight="700">SkyBridge</text>
-<text x="476" y="229" font-size="9" fill="#afbecc" >Opened pull request</text>
+<text x="476" y="229" font-size="9" fill="#afbecc" >Pull request activity</text>
 </g>
-<g><title>Session Tracker — Opened pull request</title>
+<g><title>Session Tracker — Release activity</title>
 <rect x="634" y="190" width="160" height="52" rx="7" fill="#252525" stroke="#515b6f" />
 <rect x="643" y="201" width="4" height="4" rx="1" fill="#40bace" class="live"/>
 <text x="653" y="211" font-size="11" fill="#40bace" font-weight="700">Session Tracker</text>
-<text x="643" y="229" font-size="9" fill="#afbecc" >Opened pull request</text>
+<text x="643" y="229" font-size="9" fill="#afbecc" >Release activity</text>
 </g>
 <g><text x="300" y="268" font-size="13" fill="#40bace" font-weight="700">Stack:</text><text x="397" y="268" font-size="12" fill="#afbecc" >Rust · Swift · TypeScript · Java · Python</text></g>
 <g><text x="300" y="300" font-size="13" fill="#40bace" font-weight="700">Focus:</text><text x="397" y="300" font-size="12" fill="#afbecc" >AI agents · computer interaction · systems</text></g>
