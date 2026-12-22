@@ -12,21 +12,15 @@
 
 <h2 align="center"><code>cash@github ~ $ ls ~/projects</code></h2>
 
-<p align="center"><img src="assets/projects-orbit.svg" alt="Pinned public projects as animated planets around a black hole, each labelled with its name and purpose." width="100%" /></p>
+<table width="1040"><tbody><tr><td width="1040" nowrap><a href="https://proxsyi.github.io/proxsyi/orbit-click.html?g=311a56832b726ae6"><img src="assets/projects-orbit-map-311a56832b726ae6.svg" width="994" alt="Public projects orbiting a black hole. Select a planet or project card." ismap /></a></td></tr></tbody></table>
 
-<p align="center">
-  <a href="https://github.com/proxsyi/PS5winWake"><code>01 / PS5winWake</code></a> · <a href="https://github.com/proxsyi/AiSessionTracker"><code>02 / Session Tracker</code></a> · <a href="https://github.com/proxsyi/ClientSidePortals"><code>03 / ClientSidePortals</code></a>
-</p>
-<p align="center">
-  <a href="https://github.com/proxsyi/centerpiece-pro-unlocked"><code>04 / CPro Unlocked</code></a>
-</p>
 <h2 align="center"><code>cash@github ~ $ cat contact.txt</code></h2>
 
 <p align="center">
   <a href="https://github.com/proxsyi"><img src="assets/contact-github.svg" width="48%" alt="GitHub @proxsyi" /></a>
-  <a href="https://x.com/proxsyi"><img src="assets/contact-x.svg" width="48%" alt="X @proxsyi" /></a>
+  <a href="https://versyi.com"><img src="assets/contact-versyi.svg" width="48%" alt="Versyi business" /></a>
 </p>
 <p align="center">
   <a href="https://www.instagram.com/cashmouzy/"><img src="assets/contact-instagram.svg" width="48%" alt="Instagram @cashmouzy" /></a>
-  <a href="https://versyi.com"><img src="assets/contact-versyi.svg" width="48%" alt="Versyi business" /></a>
+  <a href="https://x.com/proxsyi"><img src="assets/contact-x.svg" width="48%" alt="X @proxsyi" /></a>
 </p>
