@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="148" viewBox="0 0 400 148" role="img"><title>INSTAGRAM: @cashmouzy</title>
+<style>@keyframes nudge{0%,65%,100%{transform:translate(0,0)}78%{transform:translate(2px,-2px)}}@media(prefers-reduced-motion:no-preference){.arrow{animation:nudge 4s ease-in-out infinite}}</style>
+<g font-family="IBM Plex Mono, ui-monospace, Menlo, monospace">
+<rect x="1" y="1" width="398" height="146" rx="13" fill="#171717" stroke="#414141" />
+<rect x="2" y="2" width="396" height="67" rx="11" fill="#202020" />
+<g transform="translate(22 21) scale(1.25)" style="color:#f0f0f0"><defs><linearGradient id="ig-brand" x1="0%" y1="100%" x2="100%" y2="0%"><stop offset="0" stop-color="#feda75"/><stop offset=".24" stop-color="#fa7e1e"/><stop offset=".55" stop-color="#d62976"/><stop offset=".8" stop-color="#962fbf"/><stop offset="1" stop-color="#4f5bd5"/></linearGradient></defs><g fill="none" stroke="url(#ig-brand)" stroke-width="2.3" stroke-linecap="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.35"/><circle cx="18" cy="6" r="1.1" fill="url(#ig-brand)" stroke="none"/></g></g>
+<text x="72" y="29" font-size="11" fill="#a7aab0" font-weight="700" letter-spacing="1.6">INSTAGRAM</text>
+<text x="72" y="52" font-size="22" fill="#40bace" font-weight="700" font-family="system-ui, sans-serif">@cashmouzy</text>
+<g transform="translate(359 27)"><path class="arrow" style="animation-delay:0.6s" d="M1 14L13 2M4 2H13V11" fill="none" stroke="#40bace" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="78.0" y="111" font-size="27" fill="#e0b349" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="700">4,443</text>
+<text x="78.0" y="130" font-size="10.0" fill="#a7aab0" text-anchor="middle" font-weight="600">FOLLOWERS</text>
+<path d="M139.0 84v46" stroke="#37383c"/>
+<text x="200.0" y="111" font-size="23" fill="#e0b349" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="700">475,029</text>
+<text x="200.0" y="130" font-size="10.0" fill="#a7aab0" text-anchor="middle" font-weight="600">VIEWS · 30D</text>
+<path d="M261.0 84v46" stroke="#37383c"/>
+<text x="322.0" y="111" font-size="23" fill="#e0b349" text-anchor="middle" font-family="system-ui,sans-serif" font-weight="700">114,885</text>
+<text x="322.0" y="130" font-size="10.0" fill="#a7aab0" text-anchor="middle" font-weight="600">INTERACTIONS · 30D</text>
+</g></svg>
